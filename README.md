@@ -30,8 +30,8 @@
 * **Character Controller**: Production-ready step-up, slope handling, and wall-sliding physics controller.
 * **NavMesh & AI Pathfinding**: Scene navigation mesh generation, `NavAgentComponent`, A* pathfinding, and local obstacle avoidance.
 
-### 4. 🦀 Sub-Engine System, Rust Bridge (`rlengine-rs`), Material Graph & `.rlpak` Cook
-* **Modular Sub-Engine System**: Pluggable sub-engine architecture allowing specialized runtime modules (e.g., custom renderers, physics/AI solvers, domain-specific gameplay or 2D/voxel/simulation sub-engines) to be mounted, swapped, and orchestrated cleanly on top of the RLengine 8.0 core.
+### 4. 🦀 Sub-Engine System (Upgraded from 7.2.1), Rust Bridge (`rlengine-rs`), Material Graph & `.rlpak` Cook
+* **Upgraded Modular Sub-Engine System**: Builds on the `ISubEngine` / `SubEngineManager` foundation introduced in **RLengine 7.2.1**, upgrading it with **hot-reloadable `.dll` / Rust `cdylib` sub-engines**, isolated per-sub-engine resource/render scopes, parallel dependency-aware sub-engine scheduling, and pluggable physics/AI solvers & custom render passes.
 * **Rust C-ABI Scripting Bridge (`rlengine-rs`)**: Stable `extern "C"` ABI over ECS, Physics (`Raycast`, `ApplyImpulse`), Input, Audio, and Animation, paired with an idiomatic Rust wrapper crate and **hot-reloadable Rust `cdylib` (`.dll`) modules** alongside Lua 5.4.
 * **Node-Based Material Graph**: Visual node shader editor generating live hot-reloadable HLSL.
 * **Asset Cook & `.rlpak` Bundles**: BC7 texture compression and packed `.rlpak` archives for standalone game exports.
