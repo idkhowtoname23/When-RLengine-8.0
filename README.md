@@ -14,6 +14,8 @@
 
 ## 🚀 Planned Core Pillars for RLengine 8.0
 
+> **Note:** The features listed below represent only the initial core roadmap for **RLengine 8.0** — **many additional features, tools, and architectural upgrades are still under wraps and will be announced later!**
+
 ### 1. 🖥️ Unified Cross-API RHI (Native Vulkan 1.3 + DX12 + DX11)
 * **Native Vulkan 1.3 Backend**: Dynamic Rendering and Timeline Semaphores for native performance on Linux, SteamOS, Android, and Winlator/Turnip without DirectX-to-Vulkan translation overhead.
 * **Single-Source HLSL Pipeline**: Unified `DXC` compilation from `.hlsl` to **DXIL** (DX12), **SPIR-V** (Vulkan 1.3), and **DXBC** (DX11 Fallback).
