@@ -38,8 +38,8 @@
 
 ---
 
-## 📊 Current Baseline: RLengine 7.2 (`v7.2.0`)
+## 📊 Current Baseline: RLengine 7.2.1 (`v7.2.1`)
 Verified on **NVIDIA GeForce RTX 5060** (1600x900, DirectX 12, VSync OFF):
-* **50,001 Entities**: `506.86 FPS` (`1.973 ms`)
-* **100,001 Entities**: `325.46 FPS` (`3.073 ms`)
-* **1,000,001 Entities**: `46.80 FPS` (`21.367 ms`)
+* **50,001 Entities**: `707.33 FPS` (`1.415 ms`)
+* **100,001 Entities**: `416.64 FPS` (`2.406 ms`)
+* **1,000,001 Entities**: `41.70 FPS` (`24.212 ms`)
